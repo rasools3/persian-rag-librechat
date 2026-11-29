@@ -93,12 +93,4 @@ You can also run the 16 sample evaluation questions to test the pipeline.
 ## Project Structure
 
 The main implementation is provided in the project notebook.
-
-Generated files and cached data include:
-
-- `pdf_docs.pkl` — Cached OCR-extracted PDF documents.
-- ChromaDB vector store — Persisted document embeddings and metadata.
-
----
-
 **Note:** This project focuses on Persian document processing and retrieval, with particular attention to handling OCR noise and building a multi-source knowledge base.
