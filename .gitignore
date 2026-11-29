@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Data & models
+data/
+*.csv
+*.parquet
+*.pkl
+*.h5
+*.joblib
+models/
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker-compose.override.yml
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Vector DB
+chroma_db*/
+*.sqlite3
+
+# Notebook outputs (optional, if you want clean diffs)
+*.ipynb.bak
+
+# LangChain / cache
+.cache/
+.langchain.db
